@@ -1,1 +1,1 @@
-citations
+[1] https://chatgpt.com/share/68bd0719-e6f0-8000-8ec6-2a7e10060b2e (for taking input a list of number to decide board state)
